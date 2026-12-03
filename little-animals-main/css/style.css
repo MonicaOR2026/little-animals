@@ -1,0 +1,549 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.material-symbols-outlined {
+    font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24;
+}
+
+body {
+    background-color: pink;
+}
+
+header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: rgb(206, 116, 214);
+    padding: 8px 20px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+#header-logo {
+    width: 50px;
+    height: 50px;
+}
+
+#header-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+h2 {
+    margin-bottom: 15px;
+    text-align: center;
+}
+.gallery-top {
+    width: 100%;
+}
+
+.gallery-top img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 15px;
+}
+
+.gallery-card-container {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.gallery-card {
+    border: 2px solid rgb(206, 116, 214);
+    border-radius: 15px;
+    width: calc((100% - 3 * 10px) / 4); /* 4 por fila */
+    overflow: hidden;
+    text-align: center;
+}
+
+.gallery-card p {
+    padding: 8px;
+}
+
+.gallery-card-image-container {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+}
+
+.gallery-card-image-container img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: 50% 50%;
+}
+
+.opciones span,
+.opciones a {
+    display: block;
+    padding: 10px;
+    cursor: pointer;
+    color: black;
+    text-decoration: none;
+}
+
+.servicio {
+    display: flex;
+    justify-content: space-between;
+    border: 2px solid rgb(206, 116, 214);
+    border-radius: 15px;
+    padding: 10px 20px;
+    margin-bottom: 10px;
+    background-color: white;
+}
+
+.sobre-nosotras img {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 15px;
+    display: block;
+    margin: 0 auto 10px;
+}
+
+.contacto {
+    border: 2px solid rgb(206, 116, 214);
+    border-radius: 15px;
+    padding: 20px;
+    background-color: white;
+}
+
+footer {
+    background-color: rgb(206, 116, 214);
+    text-align: center;
+    padding: 15px;
+}
+
+
+/* ================= TABLET (hasta 1024px) ================= */
+
+@media (max-width: 1024px) {
+    main {
+        padding: 15px;
+    }
+
+    .gallery-card {
+        width: calc((100% - 2 * 10px) / 3); /* 3 por fila */
+    }
+}
+
+
+/* ================= MÓVIL (hasta 600px) ================= */
+
+@media (max-width: 600px) {
+    header {
+        padding: 6px 10px;
+    }
+
+    #header-logo {
+        width: 40px;
+        height: 40px;
+    }
+
+    nav {
+        gap: 5px;
+        font-size: 14px;
+    }
+
+    .opciones span,
+    .opciones a {
+        padding: 6px;
+    }
+
+    main {
+        padding: 10px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    .gallery-card {
+        width: calc((100% - 10px) / 2); /* 2 por fila */
+    }
+
+    .gallery-card p {
+        font-size: 14px;
+        padding: 6px;
+    }
+}
+
+
+
+/* ##########################################################################
+   ##########################################################################
+   EXAMEN · AÑADIDOS AL FINAL  (buscar: TINTES / PEINADOS / TONOS / CLIENTAS)
+   Todo scoped por id/clase propios, no afecta al resto de la web.
+   ##########################################################################
+   ########################################################################## */
+
+
+/* =====================================
+   TINTES · Dye tester
+   DESKTOP: > 992px
+   ===================================== */
+
+#tinte-section {
+    width: 100%;
+    padding: 1rem;
+}
+
+#tinte-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+#tinte-box {
+    width: 5rem;
+    height: 5rem;
+    border-radius: 50%;
+    border: 1px solid black;
+    background-color: white;
+}
+
+#tinte-buttons {
+    text-align: center;
+}
+
+#tinte-buttons button {
+    padding: 0 1rem;
+}
+
+
+/* =====================================
+   PEINADOS · Favourite hairstyles
+   DESKTOP: > 992px
+   ===================================== */
+
+#peinado-section {
+    width: 100%;
+    text-align: center;
+}
+
+#peinado-container {
+    width: 75%;
+    margin: 0 auto;
+}
+
+#peinado-info {
+    margin: 1rem;
+}
+
+.peinado-list-card {
+    border-radius: 10px;
+    border: 2px solid rgb(206, 116, 214);
+    margin: 1rem;
+    padding: .5rem;
+    background-color: white;
+}
+
+.peinado-list-card p {
+    margin-bottom: .5rem;
+}
+
+.peinado-list-card button {
+    padding: 0 1rem;
+}
+
+
+/* =====================================
+   TONOS · Tone swap
+   DESKTOP: > 992px
+   ===================================== */
+
+#tono-section {
+    width: 100%;
+    padding: 1rem;
+}
+
+#tono-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+#tono-box {
+    width: 5rem;
+    height: 5rem;
+    border-radius: 15px;
+    border: 1px solid black;
+    background-color: white;
+}
+
+#tono-buttons {
+    text-align: center;
+}
+
+#tono-buttons button {
+    padding: 0 1rem;
+}
+
+
+/* =====================================
+   CLIENTAS · Loyalty clients
+   DESKTOP: > 992px
+   ===================================== */
+
+#clienta-section {
+    width: 100%;
+    text-align: center;
+}
+
+#clienta-form {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: .5rem;
+    margin-bottom: 1rem;
+}
+
+#clienta-form button {
+    padding: 0 1rem;
+}
+
+#clienta-container {
+    width: 75%;
+    margin: 0 auto;
+}
+
+.clienta-list-card {
+    border-radius: 10px;
+    border: 2px solid rgb(206, 116, 214);
+    margin: 1rem;
+    padding: .5rem;
+    background-color: white;
+}
+
+.clienta-list-card p {
+    margin-bottom: .5rem;
+}
+
+
+/* =====================================
+   EXAMEN · TABLET: <= 992px
+   ===================================== */
+
+@media screen and (max-width: 992px) {
+    #peinado-container,
+    #clienta-container {
+        width: 100%;
+    }
+}
+
+
+/* =====================================
+   EXAMEN · MOBILE: <= 768px
+   ===================================== */
+
+@media screen and (max-width: 768px) {}
+
+
+/* ##########################################################################
+   EXTRAS: ABIERTO / RULETA / PRESUPUESTO
+   ########################################################################## */
+
+#abierto-section,
+#ruleta-section,
+#presupuesto-section {
+    text-align: center;
+}
+
+#abierto-box,
+#ruleta-box,
+#presupuesto-box {
+    border: 2px solid rgb(206, 116, 214);
+    border-radius: 15px;
+    padding: 20px;
+    background-color: white;
+}
+
+#abierto-message {
+    font-size: 1.2rem;
+}
+
+#ruleta-result {
+    font-size: 1.5rem;
+    font-weight: bold;
+    margin: 1rem 0;
+}
+
+#ruleta-button {
+    padding: 8px 20px;
+    border: none;
+    border-radius: 15px;
+    background-color: rgb(206, 116, 214);
+    cursor: pointer;
+}
+
+#ruleta-button:hover {
+    background-color: pink;
+}
+
+#presupuesto-box label {
+    display: block;
+    margin-bottom: 8px;
+    cursor: pointer;
+}
+
+#presupuesto-total {
+    margin-top: 1rem;
+    font-size: 1.3rem;
+    font-weight: bold;
+}
+
+
+/* ##########################################################################
+   CITA · Book your appointment
+   ########################################################################## */
+
+#cita-section {
+    text-align: center;
+}
+
+#cita-form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    border: 2px solid rgb(206, 116, 214);
+    border-radius: 15px;
+    padding: 20px;
+    background-color: white;
+    text-align: left;
+}
+
+.cita-field {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.cita-field input,
+.cita-field select {
+    padding: 8px;
+    border: 2px solid rgb(206, 116, 214);
+    border-radius: 10px;
+    font-size: 1rem;
+}
+
+.cita-field input:focus,
+.cita-field select:focus {
+    outline: none;
+    border-color: black;
+}
+
+#cita-button {
+    grid-column: 1 / -1;
+    padding: 10px;
+    border: none;
+    border-radius: 15px;
+    background-color: rgb(206, 116, 214);
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+#cita-button:hover {
+    background-color: pink;
+}
+
+#cita-message {
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+#cita-message.cita-error {
+    color: crimson;
+}
+
+#cita-message.cita-ok {
+    color: darkgreen;
+}
+
+#cita-list-box {
+    border: 2px solid rgb(206, 116, 214);
+    border-radius: 15px;
+    padding: 20px;
+    background-color: white;
+}
+
+.cita-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    border: 2px solid rgb(206, 116, 214);
+    border-radius: 15px;
+    padding: 10px 15px;
+    margin-top: 10px;
+    text-align: left;
+}
+
+.cita-cancel {
+    padding: 6px 14px;
+    border: none;
+    border-radius: 10px;
+    background-color: crimson;
+    color: white;
+    cursor: pointer;
+}
+
+.cita-empty {
+    margin-top: 10px;
+}
+
+#cita-total {
+    margin-top: 15px;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    #cita-form {
+        grid-template-columns: 1fr;
+    }
+
+    .cita-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
